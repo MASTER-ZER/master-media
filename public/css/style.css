@@ -1,0 +1,236 @@
+/* public/css/style.css */
+:root {
+  --black-bg: #0a0a0a;
+  --card-bg: #1a1a1a;
+  --text-primary: #f0f0f0;
+  --text-secondary: #a0a0a0;
+  --gold-primary: #FFD700;
+  --gold-gradient: linear-gradient(45deg, #FFD700, #FFA500, #FFD700);
+  --border-color: #333;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: var(--black-bg);
+  color: var(--text-primary);
+  line-height: 1.6;
+  direction: rtl;
+}
+
+.container {
+  width: 100%;
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 1rem;
+}
+
+/* Header */
+header {
+  background: var(--card-bg);
+  padding: 1rem;
+  border-bottom: 1px solid var(--border-color);
+  text-align: center;
+  margin-bottom: 1rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+header h1 {
+  background: var(--gold-gradient);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  font-size: 1.8rem;
+  font-weight: bold;
+}
+
+header nav a {
+  color: var(--gold-primary);
+  text-decoration: none;
+  font-weight: bold;
+  transition: color 0.3s;
+}
+
+header nav a:hover {
+  color: var(--text-primary);
+}
+
+/* Forms */
+.form-container {
+  background: var(--card-bg);
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(255, 215, 0, 0.1);
+  border: 1px solid var(--border-color);
+}
+
+.form-group {
+  margin-bottom: 1.5rem;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 0.5rem;
+  color: var(--text-secondary);
+}
+
+.form-group input, .form-group textarea {
+  width: 100%;
+  padding: 0.8rem;
+  background: var(--black-bg);
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  color: var(--text-primary);
+  font-size: 1rem;
+  transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+.form-group input:focus, .form-group textarea:focus {
+  outline: none;
+  border-color: var(--gold-primary);
+  box-shadow: 0 0 5px rgba(255, 215, 0, 0.5);
+}
+
+.btn {
+  display: block;
+  width: 100%;
+  background: var(--gold-gradient);
+  color: var(--black-bg);
+  padding: 0.8rem 1.5rem;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 1.1rem;
+  font-weight: bold;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(255, 215, 0, 0.4);
+}
+
+/* Posts */
+#posts-container {
+  margin-top: 2rem;
+}
+
+.post {
+  background: var(--card-bg);
+  padding: 1.5rem;
+  border-radius: 12px;
+  margin-bottom: 1.5rem;
+  border: 1px solid var(--border-color);
+  transition: transform 0.3s;
+}
+
+.post:hover {
+    transform: scale(1.02);
+}
+
+.post-header {
+  display: flex;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.post-avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  margin-left: 1rem;
+  border: 2px solid var(--gold-primary);
+}
+
+.post-username {
+  font-weight: bold;
+  color: var(--gold-primary);
+}
+
+.post-content {
+  margin-bottom: 1rem;
+  white-space: pre-wrap;
+}
+
+.post-footer {
+  font-size: 0.8rem;
+  color: var(--text-secondary);
+  display: flex;
+  justify-content: space-between;
+}
+
+/* User List */
+.user-card {
+  background: var(--card-bg);
+  padding: 1rem;
+  border-radius: 8px;
+  margin-bottom: 1rem;
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+  transition: background-color 0.3s;
+  border: 1px solid var(--border-color);
+}
+
+.user-card:hover {
+  background-color: #252525;
+}
+
+.user-avatar {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  margin-left: 1rem;
+}
+
+.user-info h4 {
+  color: var(--gold-primary);
+}
+
+/* Chat */
+#chat-window {
+  background: var(--card-bg);
+  border: 1px solid var(--border-color);
+  height: 60vh;
+  padding: 1rem;
+  overflow-y: auto;
+  border-radius: 12px;
+  margin-bottom: 1rem;
+}
+
+.message {
+  margin-bottom: 1rem;
+  padding: 0.5rem 1rem;
+  border-radius: 18px;
+  max-width: 75%;
+  clear: both;
+}
+
+.message.sent {
+  background: var(--gold-gradient);
+  color: var(--black-bg);
+  float: left;
+}
+
+.message.received {
+  background: #333;
+  color: var(--text-primary);
+  float: right;
+}
+
+/* Responsive */
+@media (min-width: 768px) {
+  .container {
+    padding: 2rem;
+  }
+  header h1 {
+    font-size: 2.2rem;
+  }
+}

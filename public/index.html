@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MASTER MEDIA</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>MASTER MEDIA</h1>
+            <nav>
+                <span id="user-info"></span>
+                <a href="/search.html" id="search-link" style="display: none; margin-right: 1rem;">بحث</a>
+                <a href="#" id="logout-link" style="display: none; margin-right: 1rem;">خروج</a>
+                <a href="/login.html" id="login-link">دخول</a>
+            </nav>
+        </header>
+        
+        <section id="create-post-section" class="form-container" style="display: none;">
+            <h3>إنشاء منشور جديد</h3>
+            <form id="create-post-form">
+                <div class="form-group"><textarea id="post-content" name="content" rows="3" placeholder="ماذا يدور في ذهنك؟" required></textarea></div>
+                <button type="submit" class="btn">نشر</button>
+            </form>
+        </section>
+
+        <main id="posts-container">
+            <p style="text-align: center; color: var(--text-secondary);">جاري التحميل...</p>
+        </main>
+    </div>
+    <script src="/js/main.js"></script>
+</body>
+</html>
